@@ -264,7 +264,6 @@ export const config: Config = {
     education: "Display education background",
     social: "Show social media links (usage: social go <number>)",
     contact: "Display contact information",
-    gui: "Open my GUI portfolio",
     pwd: "Print working directory",
     themes: "Show available themes (usage: themes set <theme>)",
     clear: "Clear the terminal screen (Ctrl+L)",
