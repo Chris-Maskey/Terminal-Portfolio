@@ -427,11 +427,6 @@ export default function Terminal() {
       </div>
     ),
 
-    gui: () => {
-      window.open(config.social.website, "_blank");
-      return <p className="text-terminal-green">Opening GUI portfolio...</p>;
-    },
-
     pwd: () => <p className="text-terminal-text">/home/{config.username}</p>,
 
     themes: (args) => {
